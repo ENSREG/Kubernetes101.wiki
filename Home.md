@@ -21,4 +21,4 @@ Kubernetes 101：一本嘗試用 100+ 圖片解釋 Kubernetes 的技術文件。
 - [Pod 基礎](https://github.com/ENSREG/learn-k8s-from-figure/wiki/Pod-Basics)
 - [Infra Container](https://github.com/ENSREG/learn-k8s-from-figure/wiki/Infra-Container)
 - [Kubernetes 中的探針](https://github.com/ENSREG/learn-k8s-from-figure/wiki/Probes)
-- [Service Basics](https://github.com/ENSREG/learn-k8s-from-figure/wiki/Service)
+- [Service Basics](https://github.com/ENSREG/Kubernetes101/wiki/Service-Basics)
