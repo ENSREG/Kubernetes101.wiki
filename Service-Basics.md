@@ -7,7 +7,15 @@ Kubernetes 中的 Pod 與 Docker Container 一樣，會有屬於自己的 networ
 
 此外，當我們透過 `kubectl apply -f svc.yaml` 建立一個 Service，並且 Kubernetes 成功使用 service 描述檔案提供的 label 資訊選擇到符合結果的 Pod 時，Kubernetes 會為符合結果的 Pod 建立對應的 Endpoint 物件，該物件會紀錄 Pod 的 IP 位址以及對應的 Port。
 
-- Cluster IP 為 Pod 的反向代理，供叢集內部的 Pod 溝通
+
+### Service 的種類
+1. Cluster IP
+  - Cluster IP 為 Pod 的反向代理，供叢集內部的 Pod 溝通
+2. NodePort
+3. LoadBalancer
+4. ExternalName
+
+### Headless Service
 
 ### 應用程式的搬遷
 文章前面有提到：當我們建立 Cluster IP 類型的 Service，並且搭配 label selector 時，K8S 會為我們建立對應到 Pod 的 Endpoint 物件。
