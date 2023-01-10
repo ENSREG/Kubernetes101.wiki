@@ -17,6 +17,8 @@ Kubernetes 中的 Pod 與 Docker Container 一樣，會有屬於自己的 networ
 
 ### Headless Service
 
+Headless Service 是指不帶有 Cluster IP 的 Service 物件（也就是指描述檔案中 `spec.clusterIP: None` 的 Service 物件），當 Service 物件不存在 Virtual IP 位址時，如果有外部服務訪問 Service 的 Domain name，Kubernetes 會直接回應 Service 對應的 Endpoint 資訊，讓外部服務可以訪問到正確的 Pod。
+
 ### 應用程式的搬遷
 文章前面有提到：當我們建立 Cluster IP 類型的 Service，並且搭配 label selector 時，K8S 會為我們建立對應到 Pod 的 Endpoint 物件。
 因此，如果我們仍有一些服務尚未搬遷至 Kubernetes，我們也可以建立一個不帶有 label selector 的 Cluster IP，再建立對應的 Endpoint 物件指向外部服務
