@@ -34,7 +34,7 @@ Cluster IP 為 Pod 的反向代理，供叢集內部的 Pod 溝通
 
 4\. ExternalName
 
-## Service 的服務探索
+## Service Discovery
 
 ### Headless Service
 
