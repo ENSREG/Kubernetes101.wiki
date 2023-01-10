@@ -1,4 +1,4 @@
-圖解 Kubernetes
+Kubernetes 101：一本嘗試用 100+ 圖片解釋 Kubernetes 的技術文件。
 
 ## 前言
 一本主要使用圖片解說並輔以少量文字補充的 Kubernetes 參考文件。
