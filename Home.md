@@ -19,10 +19,30 @@ Kubernetes 101：一本嘗試用 100+ 圖片解釋 Kubernetes 的技術文件。
 ## 目錄
 
 #### Pod 基礎
+🤔 Pod 是什麼？
+
+🤔 Pod 有關的最佳實務
 - [連結](https://github.com/ENSREG/learn-k8s-from-figure/wiki/Pod-Basics)
 #### Infra Container
+🤔 Kubernetes 如何建立 Pod 所需的 network namespace？
 - [連結](https://github.com/ENSREG/learn-k8s-from-figure/wiki/Infra-Container)
 #### Kubernetes 中的探針
+🤔 如何檢測 Pod 的狀態並且自動重啟
+
+🤔 如何確保 Pod 已經準備就緒？
+
+🤔 如果 Pod 當中運作的應用程式在容器就緒後仍需要一段時間初始化，我該怎麼做？
 - [連結](https://github.com/ENSREG/learn-k8s-from-figure/wiki/Probes)
 #### Service 基礎概念
+🤔 為什麼需要 Service
+
+🤔 Service 基礎工作原理
+
+🤔 Service 種類
 - [連結](https://github.com/ENSREG/Kubernetes101/wiki/Service-Basics)
+#### Service 進階觀念
+🤔 Headless Service 是什麼？用在哪？
+
+🤔 Selectorless Service 是什麼？用在哪？
+
+- [連結](https://github.com/ENSREG/Kubernetes101/wiki/Service-Advance)
