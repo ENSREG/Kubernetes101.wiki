@@ -33,6 +33,25 @@ Kubernetes 101：一本嘗試用 100+ 圖片解釋 Kubernetes 的技術文件。
 
 🤔 如果 Pod 當中運作的應用程式在容器就緒後仍需要一段時間初始化，我該怎麼做？
 - [連結](https://github.com/ENSREG/learn-k8s-from-figure/wiki/Probes)
+
+#### ReplicaSet 介紹
+🤔 為什麼需要 Replica（副本）
+
+🤔 如何建立 Pod 的 Replica（副本）
+#### Deployment 介紹
+🤔 什麼是 Deployment
+
+🤔 使用 Deployment 的好處是什麼？
+
+🤔 Deployment 存在的意義是什麼？
+
+#### StatefulSet 介紹
+🤔 Kubernetes 如何部署 Stateful Application（有狀態的服務）
+
+🤔 StatefulSet 的限制
+
+🤔 使用 StatefulSet 的一些觀念誤區
+
 #### Service 基礎概念
 🤔 為什麼需要 Service
 
