@@ -22,17 +22,21 @@ Kubernetes 中的 Pod 與 Docker Container 一樣，會有屬於自己的 networ
 > kube-proxy 的工作模式並非本章主題，文件中會有專門的章節介紹 kube-proxy。
 
 ## Service 的種類
-1\. Cluster IP
+
+### 1. Cluster IP
+
+<img width="966" alt="image" src="https://user-images.githubusercontent.com/42661015/212045360-57b844c3-87f9-4742-a240-919370ed5170.png">
+
 
 Cluster IP 為 Pod 的反向代理，供叢集內部的 Pod 溝通
 
-2\. NodePort
+### 2. NodePort
 
 與 Cluster IP 相似，兩者間最大的不同為 NodePort 允許外部流量進入 Kubernetes 的 Service，再經過 Service 傳入 Pod 中。
 
-3\. LoadBalancer
+### 3. LoadBalancer
 
-4\. ExternalName
+### 4. ExternalName
 
 ## Service Discovery
 
