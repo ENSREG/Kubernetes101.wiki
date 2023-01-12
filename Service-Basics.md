@@ -32,6 +32,9 @@ Cluster IP 為 Pod 的反向代理，供叢集內部的 Pod 溝通
 
 ### 2. NodePort
 
+<img width="966" alt="image" src="https://user-images.githubusercontent.com/42661015/212092146-94ae748a-c38d-438a-b48b-978fddcd0f2d.png">
+
+
 與 Cluster IP 相似，兩者間最大的不同為 NodePort 允許外部流量進入 Kubernetes 的 Service，再經過 Service 傳入 Pod 中。
 
 ### 3. LoadBalancer
