@@ -28,7 +28,9 @@ Kubernetes 中的 Pod 與 Docker Container 一樣，會有屬於自己的 networ
 <img width="966" alt="image" src="https://user-images.githubusercontent.com/42661015/212045360-57b844c3-87f9-4742-a240-919370ed5170.png">
 
 
-Cluster IP 為 Pod 的反向代理，供叢集內部的 Pod 溝通
+- Cluster IP 為 Pod 的反向代理，供叢集內部的 Pod 溝通
+- 如果客戶端 Pod 與 Service 處於同一個 namespace，那麼可以使用 `http://<service_name>` 呼叫服務
+- 反之，如果處於不同的 namespace，則需要使用 `<service_name>.<namespace_name>.svc.cluster.local`
 
 ### 2. NodePort
 
